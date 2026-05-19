@@ -32,18 +32,30 @@ color:
     bse-mist:        "#F5F7F8"
     bse-paper:       "#FFFFFF"
 
-  foreground: bse-ink
-  background: bse-paper
-  primary:    bse-teal
-  secondary:  bse-stone
-  tertiary:   bse-mist
+  foreground:
+    light: bse-ink
+    dark:  bse-mist
+  background:
+    light: bse-paper
+    dark:  bse-ink
+  primary:
+    light: bse-teal
+    dark:  bse-teal-soft
+  secondary:
+    light: bse-stone
+    dark:  bse-silver
+  tertiary:
+    light: bse-mist
+    dark:  bse-graphite
   success:    bse-leaf
   info:       bse-teal-soft
   warning:    bse-amber
   danger:     bse-coral
   light:      bse-paper
   dark:       bse-ink
-  link:       bse-teal
+  link:
+    light: bse-teal
+    dark:  bse-teal-soft
 
 typography:
   fonts:
@@ -66,39 +78,19 @@ typography:
     family: Inter
     weight: 600
     line-height: 1.2
-    color: bse-ink
+    color:
+      light: bse-ink
+      dark:  bse-mist
 
   monospace:
     family: JetBrains Mono
     size: 0.9em
 
   link:
-    color: bse-teal
+    color:
+      light: bse-teal
+      dark:  bse-teal-soft
     decoration: underline
-
-# Mode-specific overrides. Top-level definitions above act as the light-mode
-# default; dark mode flips the surface and softens the accent for contrast.
-light:
-  color:
-    background: bse-paper
-    foreground: bse-ink
-    primary:    bse-teal
-    link:       bse-teal
-  typography:
-    headings:
-      color: bse-ink
-
-dark:
-  color:
-    background: bse-ink
-    foreground: bse-mist
-    primary:    bse-teal-soft
-    secondary:  bse-silver
-    tertiary:   bse-graphite
-    link:       bse-teal-soft
-  typography:
-    headings:
-      color: bse-mist
 
 defaults:
   bootstrap:
