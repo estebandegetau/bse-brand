@@ -1,0 +1,39 @@
+name: Render examples
+
+on:
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Quarto
+        uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: release
+
+      - name: Show Quarto version
+        run: quarto --version
+
+      - name: Render examples
+        working-directory: examples
+        run: quarto render
+
+      - name: Upload rendered output
+        uses: actions/upload-artifact@v4
+        with:
+          name: brand-examples-${{ github.sha }}
+          path: examples/_output
+          if-no-files-found: error
+          retention-days: 14

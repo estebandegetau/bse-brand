@@ -1,5 +1,7 @@
 # bse-brand
 
+[![Render examples](https://github.com/estebandegetau/bse-brand/actions/workflows/render.yml/badge.svg)](https://github.com/estebandegetau/bse-brand/actions/workflows/render.yml)
+
 A [Quarto brand](https://quarto.org/docs/authoring/brand.html) for the
 **Barcelona School of Economics** — clean, minimal, patently BSE.
 
