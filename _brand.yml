@@ -1,0 +1,154 @@
+meta:
+  name:
+    full: Barcelona School of Economics
+    short: BSE
+  link:
+    home: https://bse.eu
+
+logo:
+  small:
+    light: logo/bse-mark.svg
+    dark: logo/bse-mark-dark.svg
+  medium:
+    light: logo/bse-wordmark.svg
+    dark: logo/bse-wordmark-dark.svg
+  large:
+    light: logo/bse-wordmark.svg
+    dark: logo/bse-wordmark-dark.svg
+
+color:
+  palette:
+    bse-teal:        "#00829B"
+    bse-teal-deep:   "#005F72"
+    bse-teal-soft:   "#3FB8CD"
+    bse-teal-mist:   "#E6F2F4"
+    bse-coral:       "#E94E2B"
+    bse-amber:       "#E0A100"
+    bse-leaf:        "#3A8E4A"
+    bse-ink:         "#0F1417"
+    bse-graphite:    "#1A2026"
+    bse-stone:       "#6B7780"
+    bse-silver:      "#C7CDD2"
+    bse-mist:        "#F5F7F8"
+    bse-paper:       "#FFFFFF"
+
+  foreground: bse-ink
+  background: bse-paper
+  primary:    bse-teal
+  secondary:  bse-stone
+  tertiary:   bse-mist
+  success:    bse-leaf
+  info:       bse-teal-soft
+  warning:    bse-amber
+  danger:     bse-coral
+  light:      bse-paper
+  dark:       bse-ink
+  link:       bse-teal
+
+typography:
+  fonts:
+    - family: Inter
+      source: google
+      weight: [300, 400, 500, 600, 700]
+      style: [normal, italic]
+    - family: JetBrains Mono
+      source: google
+      weight: [400, 700]
+      style: [normal, italic]
+
+  base:
+    family: Inter
+    weight: 400
+    size: 1rem
+    line-height: 1.65
+
+  headings:
+    family: Inter
+    weight: 600
+    line-height: 1.2
+    color: bse-ink
+
+  monospace:
+    family: JetBrains Mono
+    size: 0.9em
+
+  link:
+    color: bse-teal
+    decoration: underline
+
+# Mode-specific overrides. Top-level definitions above act as the light-mode
+# default; dark mode flips the surface and softens the accent for contrast.
+light:
+  color:
+    background: bse-paper
+    foreground: bse-ink
+    primary:    bse-teal
+    link:       bse-teal
+  typography:
+    headings:
+      color: bse-ink
+
+dark:
+  color:
+    background: bse-ink
+    foreground: bse-mist
+    primary:    bse-teal-soft
+    secondary:  bse-silver
+    tertiary:   bse-graphite
+    link:       bse-teal-soft
+  typography:
+    headings:
+      color: bse-mist
+
+defaults:
+  bootstrap:
+    defaults:
+      border-radius: 4px
+      border-radius-lg: 6px
+      border-radius-sm: 3px
+      navbar-padding-y: 0.75rem
+      headings-font-weight: 600
+      table-cell-padding-y: 0.6rem
+      table-cell-padding-x: 0.9rem
+      blockquote-border-color: $bse-teal
+      blockquote-border-width: 3px
+
+  quarto:
+    format:
+      html:
+        toc: true
+        toc-depth: 3
+        toc-location: right
+        smooth-scroll: true
+        anchor-sections: true
+        code-link: true
+        code-copy: true
+        code-overflow: wrap
+        link-external-newwindow: true
+        link-external-icon: false
+        fig-cap-location: bottom
+        tbl-cap-location: top
+
+      revealjs:
+        theme: default
+        slide-number: c/t
+        show-slide-number: speaker
+        controls: true
+        progress: true
+        history: true
+        center: false
+        transition: none
+        background-transition: none
+        highlight-style: github
+        code-overflow: wrap
+        code-line-numbers: false
+        title-slide-attributes:
+          data-background-color: "#00829B"
+
+      typst:
+        papersize: a4
+        margin:
+          x: 2.5cm
+          y: 2.5cm
+        fontsize: 11pt
+        section-numbering: 1.1.a

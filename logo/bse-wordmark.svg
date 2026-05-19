@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 64" role="img" aria-label="Barcelona School of Economics">
+  <title>Barcelona School of Economics</title>
+  <rect x="0" y="0" width="64" height="64" rx="6" fill="#00829B"/>
+  <text x="32" y="41"
+        text-anchor="middle"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-weight="700"
+        font-size="22"
+        letter-spacing="0.5"
+        fill="#FFFFFF">BSE</text>
+  <text x="80" y="29"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-weight="600"
+        font-size="16"
+        letter-spacing="0.2"
+        fill="#0F1417">Barcelona School</text>
+  <text x="80" y="50"
+        font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+        font-weight="400"
+        font-size="16"
+        letter-spacing="0.2"
+        fill="#6B7780">of Economics</text>
+</svg>

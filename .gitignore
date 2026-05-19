@@ -1,0 +1,5 @@
+.quarto/
+_output/
+_site/
+*.html.tmp
+.DS_Store
