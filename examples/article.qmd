@@ -1,0 +1,65 @@
+---
+title: "A short article"
+subtitle: "Demonstrating the BSE Quarto brand"
+author: "Barcelona School of Economics"
+date: today
+format: html
+---
+
+## Introduction
+
+This document exists to exercise every element of the **Barcelona School of
+Economics** Quarto brand: type, color, links, code, blockquotes, tables, and
+figures. Render it with `quarto render article.qmd`.
+
+You can switch between [light]{.bg-light} and [dark]{.bg-dark} modes using
+the toggle in the page header.
+
+## Typography
+
+The body face is *Inter* at 400; headings are Inter 600. Inline
+`code` and code blocks use *JetBrains Mono*.
+
+> A pull quote sits in a teal-bordered blockquote — the school's accent
+> color carried into prose without overwhelming it.
+
+## Code
+
+```r
+library(dplyr)
+
+starwars |>
+  filter(species == "Human") |>
+  group_by(homeworld) |>
+  summarise(n = n(), .groups = "drop") |>
+  arrange(desc(n))
+```
+
+## A small table
+
+| Programme        | Duration | Format    |
+|------------------|----------|-----------|
+| Master           | 9 months | Full-time |
+| Summer School    | 1–4 weeks| Modular   |
+| PhD              | 4 years  | Full-time |
+
+: Programme overview {.striped .hover}
+
+## Callouts
+
+::: {.callout-note}
+Notes use the brand's *info* shade — a softer teal.
+:::
+
+::: {.callout-warning}
+Warnings use a warm amber that reads cleanly against the background.
+:::
+
+::: {.callout-tip}
+Tips inherit from `success` and pick up the leaf-green accent.
+:::
+
+## Links
+
+External links — like [bse.eu](https://bse.eu) — are underlined in teal and
+open in a new tab by default.

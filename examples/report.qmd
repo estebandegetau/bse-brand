@@ -1,0 +1,35 @@
+---
+title: "A short report"
+subtitle: "BSE Quarto brand — Typst PDF"
+author: "Barcelona School of Economics"
+date: today
+format: typst
+---
+
+## Introduction
+
+This minimal report verifies the brand renders cleanly through Quarto's
+Typst pipeline: page size, margins, fonts, headings, and color accents
+should all match the HTML and slide outputs.
+
+## A table
+
+| Series           | 2023  | 2024  | 2025  |
+|------------------|------:|------:|------:|
+| Enrolled         |   612 |   648 |   702 |
+| Graduated        |   571 |   605 |   661 |
+| Placement rate   | 0.93 | 0.94 | 0.95 |
+
+: Headline figures
+
+## Code
+
+```r
+fit <- lm(mpg ~ wt + cyl, data = mtcars)
+summary(fit)$coefficients
+```
+
+## Closing
+
+The same `_brand.yml` drives every format — change a token once, all three
+outputs follow.

@@ -1,0 +1,41 @@
+---
+title: "A short deck"
+subtitle: "BSE Quarto brand — Revealjs"
+author: "Barcelona School of Economics"
+date: today
+format: revealjs
+---
+
+## Why a brand file?
+
+A single `_brand.yml` keeps color, type, and logo consistent across
+**HTML**, **slides**, and **PDF** — no per-format theming.
+
+## Code looks the same everywhere
+
+```python
+from sklearn.linear_model import LinearRegression
+model = LinearRegression().fit(X, y)
+print(model.coef_)
+```
+
+## A two-column slide
+
+:::: {.columns}
+
+::: {.column width="50%"}
+- Inter for type
+- JetBrains Mono for code
+- BSE teal `#00829B` for accents
+- Generous whitespace
+:::
+
+::: {.column width="50%"}
+> The brand carries the school's identity without shouting it.
+:::
+
+::::
+
+## Thanks
+
+Questions → [bse.eu](https://bse.eu)
